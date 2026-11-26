@@ -1,4 +1,6 @@
 ## Hi there 👋
+# [![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&size=36&pause=1000&color=58A6FF&width=435&lines=Hey!+I'm+Akshat)](https://git.io/typing-svg)
+
 
 <!--
 **akshatlamba/akshatlamba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
